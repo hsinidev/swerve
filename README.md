@@ -1,18 +1,22 @@
 <div align="center">
-# 🚀 Swerve
-### *High-Performance Interactive Web Experience & Canvas Engine*
 
-<p align="center">
-  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
-  [![Language](https://img.shields.io/badge/Language-HTML-f59e0b?style=for-the-badge)](https://github.com/hsinidev)
-  [![Framework](https://img.shields.io/badge/Framework-WebGL%20/%20HTML5%20Canvas-6366f1?style=for-the-badge)](https://github.com/hsinidev)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Swerve&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Swerve Header Banner" />
+
+  <h1>🚀 Swerve</h1>
+  <p><em>High-Performance Interactive Web Experience & Canvas Engine</em></p>
+
+  <p align="center">
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-HTML-e34c26?style=for-the-badge" alt="Language: HTML" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Framework-WebGL%20/%20HTML5%20Canvas-6366f1?style=for-the-badge" alt="Framework: WebGL / HTML5 Canvas" /></a>
+    <a href="https://github.com/hsinidev/swerve"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
+  </p>
 
 </div>
 
 ---
+
 ## 🌟 Executive Overview
 
 **Swerve** delivers a fast, responsive, and cross-platform browser experience built with **HTML** and hardware-accelerated canvas rendering.
@@ -25,6 +29,7 @@
 - **Local Storage State**: Automatic session persistence and state restoration.
 
 ---
+
 ## 🏗️ Architecture & Technology Stack
 
 - **Primary Language**: `HTML`
@@ -32,94 +37,6 @@
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
-## 📖 Deep-Dive Technical Documentation
-
-# Swerve - Play Online for Free
-
-## Overview
-Play Swerve online for free. Unblocked and available on all devices. Experience the best Swerve gameplay now!
-
-### Game Details & Guide
-# Swerve: A Comprehensive Guide to Maximizing Your Speed and Fun
------------------------------------------------
-
-## Section 1: Game Overview
-What is it?
-
-Swerve is a browser-based game that challenges players to control their ship as it navigates through increasingly complex paths in a three-dimensional space. The objective of the game is to deliver goods from one point to another while avoiding obstacles, enemies, and other hazards.
-
-### Controls
-
-To play Swerve, you will need a web browser with JavaScript enabled. The controls are simple:
-• Use your mouse or keyboard to move your ship left, right, up, down, forward, or backward.
-• Use the arrow keys (or WASD keys) to accelerate and brake.
-• You can also use your shift key to rotate your ship.
-
-## Section 2: How to Play
-Controls and Objective
-
-### Objective
-
-The game is won by delivering all of your goods from the starting point to the destination point. The player with the most deliveries in a single session wins.
-
-### Game Phases
-• Phase 1: Gathering Goods - Collect goods from one point to another.
-• Phase 2: Shipping - Deliver the collected goods to the next point.
-• Phase 3: Navigation - Avoid obstacles, enemies, and other hazards while navigating through the three-dimensional space.
-
-## Section 3: Tips and Tricks for Success
-------------------------------------------
-
-### Mastering the Controls
-• Practice moving your ship and using acceleration/deceleration to navigate through complex paths.
-• Use the shift key to rotate your ship for better visibility of obstacles and navigation.
-
-### Effective Navigation
-• Learn how to use the arrow keys (or WASD keys) effectively to accelerate and brake while navigating through tight spaces.
-• Use the ship's speedometer to gauge your ship's velocity and make adjustments accordingly.
-
-### Avoiding Hazards
-• Pay attention to your surroundings, including obstacles, enemies, and other hazards.
-• Use your ship's shields (if equipped) to protect yourself from damage.
-
-### Strategies for Endgame Delivery
-• Focus on delivering as many goods as possible in a single session.
-• Aim to deliver all of your goods to the destination point while minimizing the number of collisions or damages.
-
-## Section 4: Why You Should Play It
---------------------------------------
-
-Swerve is an engaging and challenging game that offers numerous benefits for players:
-
-### Variety and Complexity
-• Each level presents new challenges, requiring players to adapt their strategies.
-• The game's complexity increases as the levels progress, keeping players engaged and entertained.
-
-### Strategic Depth
-• Players must balance speed with navigation, all while avoiding hazards and delivering goods efficiently.
-• This strategic depth makes Swerve a great game for those who enjoy thinking critically about gameplay mechanics.
-
-### Social Aspect
-• Competitive mode allows players to challenge friends or other players online.
-• Sharing high scores on leaderboards fosters friendly competition and community engagement.
-
-## Technical Specifications
-- **Technology**: Unity WebGL
-- **Compatible Browsers**: Chrome, Firefox, Safari, Edge
-- **Architecture**: Client-side execution (HTML5/JavaScript)
-
-## About the Project
-This game is part of a curated collection of high-performance web games maintained by **HSINI MOHAMED**. The project focuses on providing unblocked, fast-loading, and responsive gaming experiences to users worldwide.
-
-**HSINI MOHAMED**
-- **Email**: [hsini.web@gmail.com](mailto:hsini.web@gmail.com)
-- **Website**: [https://unlockedgames.io](https://unlockedgames.io)
-- **Portfolio**: [Explore more games](https://unlockedgames.io)
-
----
-© 2024 **HSINI MOHAMED**. All games are hosted and maintained for educational and entertainment purposes.
-
----
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
